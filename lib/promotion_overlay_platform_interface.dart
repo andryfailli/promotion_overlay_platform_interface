@@ -55,4 +55,9 @@ abstract class PromotionOverlayPlatform extends PlatformInterface {
 
   /// Dismisses the promotion overlay if it is currently being shown
   Future<bool> dismiss();
+
+  /// Stream that fires when the overlay is dismissed by the user.
+  Stream<void> get onDismissed {
+    throw UnimplementedError('onDismissed has not been implemented.');
+  }
 }
